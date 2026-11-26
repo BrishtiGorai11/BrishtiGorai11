@@ -1,83 +1,63 @@
-<!-- ✏️ Before publishing: replace YOUR_GITHUB_USERNAME, YOUR_LINKEDIN_URL, YOUR_PORTFOLIO_URL, YOUR_EMAIL and the repo names in the project links. -->
+<!-- Replace every [ placeholder ] with your own details. Nothing below is invented. -->
 
-<div align="center">
-  <img src="./assets/hero.svg" alt="Brishti Gorai — Full-Stack Software Developer" width="100%">
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+    <img src="./dark.svg" alt="Vaibhav Khushalani — AI workflows, cinematic websites and creative development" width="100%">
+  </picture>
+</p>
 
-<br>
+## 👋 Hi, I'm Vaibhav
 
-<div align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</div>
+I build with **AI workflows**, **cinematic websites**, and **creative development**, and share what I learn along the way.
 
-<br>
+> [ One-line personal tagline ]
 
-## ✦ About Me
+## 🎯 Focus
 
-<table>
-  <tr>
-    <td width="52%" valign="middle">
-      <img src="./assets/terminal.svg" alt="Animated terminal introduction" width="100%">
-    </td>
-    <td width="48%" valign="middle">
-      <p>I'm <b>Brishti</b>, a software developer who loves building practical products across the frontend and backend — and taking a feature from a rough idea to a polished, working implementation.</p>
-      <ul>
-        <li>⚡ Full-stack problem solver</li>
-        <li>🌱 Learning: <b>React · Next.js · REST APIs · Python · SQL</b></li>
-        <li>🧩 Focus: clean code and thoughtful UX</li>
-        <li>🎯 Goal: ship meaningful projects and grow as an engineer</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## 🛠️ Tech & Skills
-
-<img src="./assets/skills.svg" alt="Animated technology and skills marquee" width="100%">
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,python,fastapi,postgres,git,github,vscode&perline=11" alt="Technology icons">
-</div>
+- AI workflows
+- Cinematic websites
+- Creative development
+- [ Add more areas ]
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/YOUR_GITHUB_USERNAME/ngo-project"><img src="./assets/project-lifedrop.svg" alt="LifeDrop — NGO Platform" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/YOUR_GITHUB_USERNAME/tender-intelligence"><img src="./assets/project-tender.svg" alt="Tender Intelligence Platform" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/YOUR_GITHUB_USERNAME/store-app"><img src="./assets/project-store.svg" alt="Small Business Store" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><img src="./assets/project-more.svg" alt="More projects in progress" width="100%"></a></td>
-  </tr>
-</table>
+| Project | Description |
+| --- | --- |
+| [cinematic-portfolio](https://github.com/VaibhavKhushalani/cinematic-portfolio) | Cinematic portfolio website |
+| [ Project 02 ] | [ Short description ] |
+| [ Project 03 ] | [ Short description ] |
 
-## 📈 GitHub at a Glance
+## 🧰 Engineering Stack
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E5E7EB" alt="GitHub statistics">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=22D3EE&text_color=E5E7EB" alt="Most used languages">
-</div>
+[ Add your languages, frameworks, tools ]
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=E5E7EB&line=22D3EE&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph">
-</div>
+## ✍️ Writing & Content
 
-## 🐍 Contribution Trail
+- Articles: [Medium](https://medium.com/@vaibhavkhushalani)
+- Videos: [YouTube @vaibhav.create](https://www.youtube.com/@vaibhav.create)
+- Short-form: [Instagram @vaibhav.create](https://www.instagram.com/vaibhav.create)
 
-<div align="center">
+---
+
+<h2 align="center">📊 GitHub Contributions</h2>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg">
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
   </picture>
-</div>
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views">
-</div>
+---
 
-<img src="./assets/footer.svg" alt="Let's build something meaningful" width="100%">
+## 📫 Connect
+
+[🌐 Portfolio](https://vaibhav-create.vercel.app) ·
+[🐙 GitHub](https://github.com/VaibhavKhushalani) ·
+[💼 LinkedIn](https://www.linkedin.com/in/vaibhav-khushalani-760217136) ·
+[✍️ Medium](https://medium.com/@vaibhavkhushalani) ·
+[📸 Instagram](https://www.instagram.com/vaibhav.create) ·
+[▶️ YouTube](https://www.youtube.com/@vaibhav.create)
