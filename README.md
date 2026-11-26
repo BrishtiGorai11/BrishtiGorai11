@@ -1,43 +1,34 @@
-<!-- Replace every [ placeholder ] with your own details. Nothing below is invented. -->
+<!-- Replace every [ placeholder ] with your own details. Nothing here is invented. -->
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./dark.svg" alt="Vaibhav Khushalani — AI workflows, cinematic websites and creative development" width="100%">
+    <img src="./dark.svg" alt="Brishti — developer profile" width="100%">
   </picture>
 </p>
 
-## 👋 Hi, I'm Vaibhav
+## 👋 Hi, I'm Brishti
 
-I build with **AI workflows**, **cinematic websites**, and **creative development**, and share what I learn along the way.
+[ One or two sentences about what you do. ]
 
-> [ One-line personal tagline ]
+> [ Personal tagline ]
 
 ## 🎯 Focus
 
-- AI workflows
-- Cinematic websites
-- Creative development
-- [ Add more areas ]
+- [ Focus area 1 ]
+- [ Focus area 2 ]
 
 ## 🚀 Featured Projects
 
 | Project | Description |
 | --- | --- |
-| [cinematic-portfolio](https://github.com/VaibhavKhushalani/cinematic-portfolio) | Cinematic portfolio website |
+| [ Project 01 ](https://github.com/YOUR_USERNAME/PROJECT) | [ Short description ] |
 | [ Project 02 ] | [ Short description ] |
-| [ Project 03 ] | [ Short description ] |
 
 ## 🧰 Engineering Stack
 
-[ Add your languages, frameworks, tools ]
-
-## ✍️ Writing & Content
-
-- Articles: [Medium](https://medium.com/@vaibhavkhushalani)
-- Videos: [YouTube @vaibhav.create](https://www.youtube.com/@vaibhav.create)
-- Short-form: [Instagram @vaibhav.create](https://www.instagram.com/vaibhav.create)
+[ Your languages, frameworks, tools ]
 
 ---
 
@@ -45,9 +36,9 @@ I build with **AI workflows**, **cinematic websites**, and **creative developmen
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/VaibhavKhushalani/github-snake/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/github-snake/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
   </picture>
 </p>
 
@@ -55,9 +46,6 @@ I build with **AI workflows**, **cinematic websites**, and **creative developmen
 
 ## 📫 Connect
 
-[🌐 Portfolio](https://vaibhav-create.vercel.app) ·
-[🐙 GitHub](https://github.com/VaibhavKhushalani) ·
-[💼 LinkedIn](https://www.linkedin.com/in/vaibhav-khushalani-760217136) ·
-[✍️ Medium](https://medium.com/@vaibhavkhushalani) ·
-[📸 Instagram](https://www.instagram.com/vaibhav.create) ·
-[▶️ YouTube](https://www.youtube.com/@vaibhav.create)
+[ GitHub ](https://github.com/YOUR_GITHUB_USERNAME) ·
+[ LinkedIn ](#) ·
+[ Portfolio ](#)
